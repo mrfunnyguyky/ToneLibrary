@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleDisplayName</key><string>Tone Library</string>
+<key>CFBundleIdentifier</key><string>com.brandonwimsatt.ToneLibrary</string>
+<key>CFBundleName</key><string>ToneLibrary</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconName</key><string>AppIcon</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>CFBundleURLTypes</key><array><dict><key>CFBundleURLName</key><string>TONE3000 OAuth</string><key>CFBundleURLSchemes</key><array><string>tonelibrary</string></array></dict></array>
+<key>NSHumanReadableCopyright</key><string>Copyright © 2026</string>
+</dict></plist>

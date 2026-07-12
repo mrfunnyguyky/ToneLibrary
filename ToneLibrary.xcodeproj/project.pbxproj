@@ -1,0 +1,46 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		93FC1EC9AFAB460AB8A3A6B7 /* ToneLibraryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 495665DD1AD442CBAE1CC523 /* ToneLibraryApp.swift */; };
+		83048C9B08A144478CA947B7 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDB58AC0200F4996A7CAD487 /* Models.swift */; };
+		DC9BC81389AD4A94ACD24444 /* Tone3000Client.swift in Sources */ = {isa = PBXBuildFile; fileRef = D20175C0F67F47F8A7D769C0 /* Tone3000Client.swift */; };
+		77CC3D9E3EF4494982673349 /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 316B7AE09D4845FA99137EBD /* LibraryStore.swift */; };
+		8F9E639225794720AB8A0A0C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8423852E36C460086E67AF2 /* ContentView.swift */; };
+		71B63ECE660A4B8D8C595AF7 /* ToneBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8599899F50C845168E37BEA6 /* ToneBrowserView.swift */; };
+		7E3DB066FFD046D7B91F52BC /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B86F716AB22E48789E088CE4 /* SettingsView.swift */; };
+        A10000000000000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000002 /* Assets.xcassets */; };
+		495665DD1AD442CBAE1CC523 /* ToneLibraryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToneLibraryApp.swift; sourceTree = "<group>"; };
+		CDB58AC0200F4996A7CAD487 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		D20175C0F67F47F8A7D769C0 /* Tone3000Client.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tone3000Client.swift; sourceTree = "<group>"; };
+		316B7AE09D4845FA99137EBD /* LibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryStore.swift; sourceTree = "<group>"; };
+		B8423852E36C460086E67AF2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8599899F50C845168E37BEA6 /* ToneBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToneBrowserView.swift; sourceTree = "<group>"; };
+		B86F716AB22E48789E088CE4 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		81738DD14B33469E8B2B329C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        A10000000000000000000002 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+        A10000000000000000000003 /* ToneLibrary.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ToneLibrary.entitlements; sourceTree = "<group>"; };
+		21287BDCB7744EF5B6080D61 /* ToneLibrary.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ToneLibrary.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		04D892D0561B4220808674B1 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		EA673191AD7C44E9AB8E40EB = {isa = PBXGroup; children = (9A0DB05A801E44BCBF98454E, 76AE0797535D43EEA74A0864, D330E7127A5F4EC3A486EED4, 71A6CD31207448428E426DDA, E3809F98B35A4F6DB163C477, B1D8C17630144D1381E7B104); sourceTree = "<group>"; };
+		9A0DB05A801E44BCBF98454E /* App */ = {isa = PBXGroup; children = (495665DD1AD442CBAE1CC523,); path = ToneLibrary/App; sourceTree = SOURCE_ROOT; };
+		76AE0797535D43EEA74A0864 /* Models */ = {isa = PBXGroup; children = (CDB58AC0200F4996A7CAD487,); path = ToneLibrary/Models; sourceTree = SOURCE_ROOT; };
+		D330E7127A5F4EC3A486EED4 /* Services */ = {isa = PBXGroup; children = (D20175C0F67F47F8A7D769C0, 316B7AE09D4845FA99137EBD,); path = ToneLibrary/Services; sourceTree = SOURCE_ROOT; };
+		71A6CD31207448428E426DDA /* Views */ = {isa = PBXGroup; children = (B8423852E36C460086E67AF2, 8599899F50C845168E37BEA6, B86F716AB22E48789E088CE4,); path = ToneLibrary/Views; sourceTree = SOURCE_ROOT; };
+		E3809F98B35A4F6DB163C477 /* Resources */ = {isa = PBXGroup; children = (A10000000000000000000002, 81738DD14B33469E8B2B329C, A10000000000000000000003,); path = ToneLibrary/Resources; sourceTree = SOURCE_ROOT; };
+		B1D8C17630144D1381E7B104 /* Products */ = {isa = PBXGroup; children = (21287BDCB7744EF5B6080D61,); name = Products; sourceTree = "<group>"; };
+		B060D47514BA47E7845FAA44 /* ToneLibrary */ = {isa = PBXNativeTarget; buildConfigurationList = 38686D439211400B85C2DBB1; buildPhases = (4765415A23DB43068665E839, 04D892D0561B4220808674B1, 4A6B12365941426DBEDAC4BA); buildRules = (); dependencies = (); name = ToneLibrary; productName = ToneLibrary; productReference = 21287BDCB7744EF5B6080D61; productType = "com.apple.product-type.application"; };
+		FD05F65E429645FBA41DCB5C /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 2610; LastUpgradeCheck = 2610; TargetAttributes = {B060D47514BA47E7845FAA44 = {CreatedOnToolsVersion = 26.1; }; }; }; buildConfigurationList = 168C0DFFBCEB4B2DBC355DF6; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = EA673191AD7C44E9AB8E40EB; productRefGroup = B1D8C17630144D1381E7B104; projectDirPath = ""; projectRoot = ""; targets = (B060D47514BA47E7845FAA44,); };
+		4A6B12365941426DBEDAC4BA /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001 /* Assets.xcassets in Resources */,); runOnlyForDeploymentPostprocessing = 0; };
+		4765415A23DB43068665E839 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (93FC1EC9AFAB460AB8A3A6B7, 83048C9B08A144478CA947B7, DC9BC81389AD4A94ACD24444, 77CC3D9E3EF4494982673349, 8F9E639225794720AB8A0A0C, 71B63ECE660A4B8D8C595AF7, 7E3DB066FFD046D7B91F52BC); runOnlyForDeploymentPostprocessing = 0; };
+		0665DEC1B2F3433F9CD5FC2F /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; MACOSX_DEPLOYMENT_TARGET = 14.0; SDKROOT = macosx; SWIFT_VERSION = 5.0; GCC_OPTIMIZATION_LEVEL = 0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		AAA23A4BEC88442C96514399 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; MACOSX_DEPLOYMENT_TARGET = 14.0; SDKROOT = macosx; SWIFT_VERSION = 5.0; SWIFT_COMPILATION_MODE = wholemodule; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release; };
+		63463ACECDBD45B4969259AB /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_ENTITLEMENTS = ToneLibrary/Resources/ToneLibrary.entitlements; CODE_SIGN_STYLE = Automatic; COMBINE_HIDPI_IMAGES = YES; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = ToneLibrary/Resources/Info.plist; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.brandonwimsatt.ToneLibrary; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; ENABLE_HARDENED_RUNTIME = YES; }; name = Debug; };
+		89C71A223AE1446292E8BF4A /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_ENTITLEMENTS = ToneLibrary/Resources/ToneLibrary.entitlements; CODE_SIGN_STYLE = Automatic; COMBINE_HIDPI_IMAGES = YES; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = ToneLibrary/Resources/Info.plist; LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks"; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.brandonwimsatt.ToneLibrary; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; ENABLE_HARDENED_RUNTIME = YES; }; name = Release; };
+		168C0DFFBCEB4B2DBC355DF6 = {isa = XCConfigurationList; buildConfigurations = (0665DEC1B2F3433F9CD5FC2F, AAA23A4BEC88442C96514399); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		38686D439211400B85C2DBB1 = {isa = XCConfigurationList; buildConfigurations = (63463ACECDBD45B4969259AB, 89C71A223AE1446292E8BF4A); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = FD05F65E429645FBA41DCB5C /* Project object */;
+}
